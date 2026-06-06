@@ -1,0 +1,3787 @@
+{
+  "ExtrapolatedClock": {
+    "Extrapolating": true,
+    "Remaining": "00:03:24",
+    "Utc": "2026-05-23T20:36:35.262742Z",
+    "_kf": true
+  },
+  "Heartbeat": {
+    "Utc": "2026-05-23T20:36:35.8285122Z",
+    "_kf": true
+  },
+  "SessionData": {
+    "Series": [
+      {
+        "QualifyingPart": 1,
+        "Utc": "2026-05-23T19:48:28.139Z"
+      },
+      {
+        "QualifyingPart": 2,
+        "Utc": "2026-05-23T20:23:59.902Z"
+      }
+    ],
+    "StatusSeries": [
+      {
+        "TrackStatus": "AllClear",
+        "Utc": "2026-05-23T19:37:50.793Z"
+      },
+      {
+        "SessionStatus": "Started",
+        "Utc": "2026-05-23T20:00:00.077Z"
+      },
+      {
+        "SessionStatus": "Finished",
+        "Utc": "2026-05-23T20:18:00.074Z"
+      },
+      {
+        "TrackStatus": "Yellow",
+        "Utc": "2026-05-23T20:19:59.151Z"
+      },
+      {
+        "TrackStatus": "AllClear",
+        "Utc": "2026-05-23T20:22:59.273Z"
+      },
+      {
+        "SessionStatus": "Inactive",
+        "Utc": "2026-05-23T20:24:02.87Z"
+      },
+      {
+        "SessionStatus": "Started",
+        "Utc": "2026-05-23T20:25:00.069Z"
+      }
+    ],
+    "_kf": true
+  },
+  "SessionInfo": {
+    "ArchiveStatus": {
+      "Status": "Generating"
+    },
+    "EndDate": "2026-05-23T17:00:00",
+    "GmtOffset": "-04:00:00",
+    "Key": 11287,
+    "Meeting": {
+      "Circuit": {
+        "Key": 23,
+        "ShortName": "Montreal"
+      },
+      "Country": {
+        "Code": "CAN",
+        "Key": 46,
+        "Name": "Canada"
+      },
+      "Key": 1285,
+      "Location": "Montréal",
+      "Name": "Canadian Grand Prix",
+      "Number": 5,
+      "OfficialName": "FORMULA 1 LENOVO GRAND PRIX DU CANADA 2026"
+    },
+    "Name": "Qualifying",
+    "Path": "2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/",
+    "SessionStatus": "Started",
+    "StartDate": "2026-05-23T16:00:00",
+    "Type": "Qualifying",
+    "_kf": true
+  },
+  "TimingData": {
+    "CutOffPercentage": "107",
+    "CutOffTime": "1:18.516",
+    "Lines": {
+      "1": {
+        "BestLapTime": {
+          "Lap": 15,
+          "Value": "1:13.144"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 9,
+            "Value": "1:13.503"
+          },
+          {
+            "Lap": 15,
+            "Value": "1:13.144"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "3:14.668"
+        },
+        "Line": 2,
+        "NumberOfLaps": 17,
+        "NumberOfPitStops": 3,
+        "PitOut": false,
+        "Position": "2",
+        "RacingNumber": "1",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "32.254",
+            "Segments": [
+              {
+                "Status": 2064
+              },
+              {
+                "Status": 2064
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "32.254"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "25.878",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "29.103",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "227"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+0.123",
+            "TimeDifftoPositionAhead": "+0.123"
+          },
+          {
+            "TimeDiffToFastest": "+0.068",
+            "TimeDifftoPositionAhead": "+0.068"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 576,
+        "Stopped": false
+      },
+      "10": {
+        "BestLapTime": {
+          "Lap": 8,
+          "Value": "1:14.711"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 8,
+            "Value": "1:14.698"
+          },
+          {
+            "Lap": 8,
+            "Value": "1:14.711"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "1:31.070"
+        },
+        "Line": 15,
+        "NumberOfLaps": 17,
+        "NumberOfPitStops": 3,
+        "PitOut": false,
+        "Position": "15",
+        "RacingNumber": "10",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "23.788",
+            "Segments": [
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "23.788"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "26.514",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "26.514"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "40.768",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "40.768"
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "275"
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "230"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "245"
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "118"
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+1.318",
+            "TimeDifftoPositionAhead": "+0.136"
+          },
+          {
+            "TimeDiffToFastest": "+1.635",
+            "TimeDifftoPositionAhead": "+0.141"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 64,
+        "Stopped": false
+      },
+      "11": {
+        "BestLapTime": {
+          "Lap": 9,
+          "Value": "1:15.429"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 9,
+            "Value": "1:15.429"
+          },
+          {},
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": true,
+        "KnockedOut": true,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": ""
+        },
+        "Line": 20,
+        "NumberOfLaps": 11,
+        "NumberOfPitStops": 2,
+        "PitOut": false,
+        "Position": "20",
+        "RacingNumber": "11",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "23.500",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "30.963",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "39.391",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "275"
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+2.049",
+            "TimeDifftoPositionAhead": "+0.233"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 208,
+        "Stopped": false
+      },
+      "12": {
+        "BestLapTime": {
+          "Lap": 9,
+          "Value": "1:13.076"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 5,
+            "Value": "1:13.380"
+          },
+          {
+            "Lap": 9,
+            "Value": "1:13.076"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "1:29.285"
+        },
+        "Line": 1,
+        "NumberOfLaps": 12,
+        "NumberOfPitStops": 2,
+        "PitOut": false,
+        "Position": "1",
+        "RacingNumber": "12",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "22.388",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "22.388"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "26.791",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "26.791"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "33.220",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "230"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "242"
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "246"
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 64,
+        "Stopped": false
+      },
+      "14": {
+        "BestLapTime": {
+          "Lap": 10,
+          "Value": "1:15.196"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 10,
+            "Value": "1:15.196"
+          },
+          {},
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": true,
+        "KnockedOut": true,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": ""
+        },
+        "Line": 19,
+        "NumberOfLaps": 11,
+        "NumberOfPitStops": 2,
+        "PitOut": false,
+        "Position": "19",
+        "RacingNumber": "14",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "24.975",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "28.062",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "29.883",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "192"
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+1.816",
+            "TimeDifftoPositionAhead": "+0.345"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 208,
+        "Stopped": false
+      },
+      "16": {
+        "BestLapTime": {
+          "Lap": 16,
+          "Value": "1:13.815"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 9,
+            "Value": "1:13.825"
+          },
+          {
+            "Lap": 16,
+            "Value": "1:13.815"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "3:02.389"
+        },
+        "Line": 9,
+        "NumberOfLaps": 18,
+        "NumberOfPitStops": 2,
+        "PitOut": true,
+        "Position": "9",
+        "RacingNumber": "16",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "22.597",
+            "Segments": [
+              {
+                "Status": 2064
+              },
+              {
+                "Status": 2064
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "25.525",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "29.545",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+0.445",
+            "TimeDifftoPositionAhead": "+0.058"
+          },
+          {
+            "TimeDiffToFastest": "+0.739",
+            "TimeDifftoPositionAhead": "+0.204"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 608,
+        "Stopped": false
+      },
+      "18": {
+        "BestLapTime": {
+          "Lap": 8,
+          "Value": "1:16.195"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 8,
+            "Value": "1:16.195"
+          },
+          {},
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": true,
+        "KnockedOut": true,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": ""
+        },
+        "Line": 21,
+        "NumberOfLaps": 10,
+        "NumberOfPitStops": 2,
+        "PitOut": false,
+        "Position": "21",
+        "RacingNumber": "18",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "26.312",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "32.115",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "37.541",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "263"
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+2.815",
+            "TimeDifftoPositionAhead": "+0.766"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 208,
+        "Stopped": false
+      },
+      "23": {
+        "BestLapTime": {
+          "Lap": 9,
+          "Value": "1:14.851"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 9,
+            "Value": "1:14.851"
+          },
+          {},
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": true,
+        "KnockedOut": true,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": ""
+        },
+        "Line": 18,
+        "NumberOfLaps": 13,
+        "NumberOfPitStops": 2,
+        "PitOut": false,
+        "Position": "18",
+        "RacingNumber": "23",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "26.294",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "28.341",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "29.702",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "276"
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+1.471",
+            "TimeDifftoPositionAhead": "+0.006"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 208,
+        "Stopped": false
+      },
+      "27": {
+        "BestLapTime": {
+          "Lap": 14,
+          "Value": "1:13.977"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 10,
+            "Value": "1:14.562"
+          },
+          {
+            "Lap": 14,
+            "Value": "1:13.977"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "1:24.979"
+        },
+        "Line": 10,
+        "NumberOfLaps": 18,
+        "NumberOfPitStops": 3,
+        "PitOut": false,
+        "Position": "10",
+        "RacingNumber": "27",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": true,
+            "PreviousValue": "21.053",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2049
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "21.053"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": true,
+            "PreviousValue": "23.335",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2049
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "23.335"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "36.574",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": true,
+            "Status": 0,
+            "Value": "252"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "286"
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+1.182",
+            "TimeDifftoPositionAhead": "+0.096"
+          },
+          {
+            "TimeDiffToFastest": "+0.901",
+            "TimeDifftoPositionAhead": "+0.162"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 64,
+        "Stopped": false
+      },
+      "3": {
+        "BestLapTime": {
+          "Lap": 9,
+          "Value": "1:13.479"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 4,
+            "Value": "1:14.067"
+          },
+          {
+            "Lap": 9,
+            "Value": "1:13.479"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "3:27.349"
+        },
+        "Line": 6,
+        "NumberOfLaps": 11,
+        "NumberOfPitStops": 2,
+        "PitOut": false,
+        "Position": "6",
+        "RacingNumber": "3",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "29.027",
+            "Segments": [
+              {
+                "Status": 2064
+              },
+              {
+                "Status": 2064
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "29.027"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "27.801",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "27.801"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "29.242",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "214"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "240"
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "246"
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+0.687",
+            "TimeDifftoPositionAhead": "+0.114"
+          },
+          {
+            "TimeDiffToFastest": "+0.403",
+            "TimeDifftoPositionAhead": "+0.063"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 576,
+        "Stopped": false
+      },
+      "30": {
+        "BestLapTime": {
+          "Lap": 9,
+          "Value": "1:27.946"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 9,
+            "Value": "1:14.346"
+          },
+          {
+            "Lap": 9,
+            "Value": "1:27.946"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": true,
+          "Status": 0,
+          "Value": "1:27.946"
+        },
+        "Line": 16,
+        "NumberOfLaps": 19,
+        "NumberOfPitStops": 3,
+        "PitOut": false,
+        "Position": "16",
+        "RacingNumber": "30",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": true,
+            "PreviousValue": "21.070",
+            "Segments": [
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2049
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "21.070"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "23.680",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2049
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "23.680"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "35.457",
+            "Segments": [
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": true,
+            "Status": 0,
+            "Value": "251"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": true,
+            "Status": 0,
+            "Value": "286"
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+0.966",
+            "TimeDifftoPositionAhead": "+0.070"
+          },
+          {
+            "TimeDiffToFastest": "+14.870",
+            "TimeDifftoPositionAhead": "+13.235"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 64,
+        "Stopped": false
+      },
+      "31": {
+        "BestLapTime": {
+          "Lap": 11,
+          "Value": "1:14.845"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 11,
+            "Value": "1:14.845"
+          },
+          {},
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": true,
+        "KnockedOut": true,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": ""
+        },
+        "Line": 17,
+        "NumberOfLaps": 12,
+        "NumberOfPitStops": 2,
+        "PitOut": false,
+        "Position": "17",
+        "RacingNumber": "31",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "24.667",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "28.475",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "29.763",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "267"
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+1.465",
+            "TimeDifftoPositionAhead": "+0.070"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 208,
+        "Stopped": false
+      },
+      "41": {
+        "BestLapTime": {
+          "Lap": 15,
+          "Value": "1:13.572"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 7,
+            "Value": "1:13.895"
+          },
+          {
+            "Lap": 15,
+            "Value": "1:13.572"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "3:47.242"
+        },
+        "Line": 7,
+        "NumberOfLaps": 17,
+        "NumberOfPitStops": 3,
+        "PitOut": false,
+        "Position": "7",
+        "RacingNumber": "41",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "40.067",
+            "Segments": [
+              {
+                "Status": 2064
+              },
+              {
+                "Status": 2064
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "40.067"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "26.666",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "29.310",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "231"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+0.515",
+            "TimeDifftoPositionAhead": "+0.070"
+          },
+          {
+            "TimeDiffToFastest": "+0.496",
+            "TimeDifftoPositionAhead": "+0.093"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 576,
+        "Stopped": false
+      },
+      "43": {
+        "BestLapTime": {
+          "Lap": 13,
+          "Value": "1:14.045"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 9,
+            "Value": "1:14.466"
+          },
+          {
+            "Lap": 13,
+            "Value": "1:14.045"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "1:29.977"
+        },
+        "Line": 11,
+        "NumberOfLaps": 17,
+        "NumberOfPitStops": 3,
+        "PitOut": false,
+        "Position": "11",
+        "RacingNumber": "43",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "24.563",
+            "Segments": [
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "24.563"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "27.983",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "27.983"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "37.431",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "37.431"
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": true,
+            "Status": 0,
+            "Value": "278"
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "231"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "243"
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "244"
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+1.086",
+            "TimeDifftoPositionAhead": "+0.017"
+          },
+          {
+            "TimeDiffToFastest": "+0.969",
+            "TimeDifftoPositionAhead": "+0.068"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 64,
+        "Stopped": false
+      },
+      "44": {
+        "BestLapTime": {
+          "Lap": 14,
+          "Value": "1:13.270"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 10,
+            "Value": "1:13.767"
+          },
+          {
+            "Lap": 14,
+            "Value": "1:13.270"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "1:27.664"
+        },
+        "Line": 4,
+        "NumberOfLaps": 18,
+        "NumberOfPitStops": 2,
+        "PitOut": false,
+        "Position": "4",
+        "RacingNumber": "44",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "26.840",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "26.840"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "25.863",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "25.863"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "34.961",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "34.961"
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "247"
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "240"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "264"
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "253"
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+0.387",
+            "TimeDifftoPositionAhead": "+0.113"
+          },
+          {
+            "TimeDiffToFastest": "+0.194",
+            "TimeDifftoPositionAhead": "+0.066"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 64,
+        "Stopped": false
+      },
+      "5": {
+        "BestLapTime": {
+          "Lap": 15,
+          "Value": "1:14.426"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 11,
+            "Value": "1:14.775"
+          },
+          {
+            "Lap": 15,
+            "Value": "1:14.426"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "1:26.308"
+        },
+        "Line": 13,
+        "NumberOfLaps": 19,
+        "NumberOfPitStops": 3,
+        "PitOut": false,
+        "Position": "13",
+        "RacingNumber": "5",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "21.279",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "21.279"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "26.972",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "35.095",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "251"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+1.395",
+            "TimeDifftoPositionAhead": "+0.077"
+          },
+          {
+            "TimeDiffToFastest": "+1.350",
+            "TimeDifftoPositionAhead": "+0.095"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 64,
+        "Stopped": false
+      },
+      "55": {
+        "BestLapTime": {
+          "Lap": 9,
+          "Value": "1:14.331"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 9,
+            "Value": "1:14.276"
+          },
+          {
+            "Lap": 9,
+            "Value": "1:14.331"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "4:05.873"
+        },
+        "Line": 12,
+        "NumberOfLaps": 18,
+        "NumberOfPitStops": 4,
+        "PitOut": false,
+        "Position": "12",
+        "RacingNumber": "55",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "35.609",
+            "Segments": [
+              {
+                "Status": 2064
+              },
+              {
+                "Status": 2064
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "35.609"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "28.925",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "29.668",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": true,
+            "Status": 0,
+            "Value": "248"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+0.896",
+            "TimeDifftoPositionAhead": "+0.209"
+          },
+          {
+            "TimeDiffToFastest": "+1.255",
+            "TimeDifftoPositionAhead": "+0.286"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 576,
+        "Stopped": false
+      },
+      "6": {
+        "BestLapTime": {
+          "Lap": 9,
+          "Value": "1:13.204"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 4,
+            "Value": "1:13.654"
+          },
+          {
+            "Lap": 9,
+            "Value": "1:13.204"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "3:28.410"
+        },
+        "Line": 3,
+        "NumberOfLaps": 11,
+        "NumberOfPitStops": 2,
+        "PitOut": false,
+        "Position": "3",
+        "RacingNumber": "6",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "29.602",
+            "Segments": [
+              {
+                "Status": 2064
+              },
+              {
+                "Status": 2064
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "29.602"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "30.908",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "30.908"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "29.181",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "185"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "256"
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+0.274",
+            "TimeDifftoPositionAhead": "+0.095"
+          },
+          {
+            "TimeDiffToFastest": "+0.128",
+            "TimeDifftoPositionAhead": "+0.060"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 576,
+        "Stopped": false
+      },
+      "63": {
+        "BestLapTime": {
+          "Lap": 9,
+          "Value": "1:13.611"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 5,
+            "Value": "1:13.953"
+          },
+          {
+            "Lap": 9,
+            "Value": "1:13.611"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "1:25.769"
+        },
+        "Line": 8,
+        "NumberOfLaps": 13,
+        "NumberOfPitStops": 2,
+        "PitOut": false,
+        "Position": "8",
+        "RacingNumber": "63",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "23.150",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "23.150"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "27.032",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "27.032"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "33.424",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "35.587"
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "274"
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "235"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "241"
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "249"
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+0.573",
+            "TimeDifftoPositionAhead": "+0.058"
+          },
+          {
+            "TimeDiffToFastest": "+0.535",
+            "TimeDifftoPositionAhead": "+0.039"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 64,
+        "Stopped": false
+      },
+      "77": {
+        "BestLapTime": {
+          "Lap": 5,
+          "Value": "1:16.272"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 5,
+            "Value": "1:16.272"
+          },
+          {},
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": true,
+        "KnockedOut": true,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": ""
+        },
+        "Line": 22,
+        "NumberOfLaps": 10,
+        "NumberOfPitStops": 2,
+        "PitOut": false,
+        "Position": "22",
+        "RacingNumber": "77",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "22.588",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "24.598",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "43.048",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "295"
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+2.892",
+            "TimeDifftoPositionAhead": "+0.077"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 208,
+        "Stopped": false
+      },
+      "81": {
+        "BestLapTime": {
+          "Lap": 14,
+          "Value": "1:13.416"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 8,
+            "Value": "1:13.559"
+          },
+          {
+            "Lap": 14,
+            "Value": "1:13.416"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "1:30.662"
+        },
+        "Line": 5,
+        "NumberOfLaps": 18,
+        "NumberOfPitStops": 3,
+        "PitOut": false,
+        "Position": "5",
+        "RacingNumber": "81",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "29.819",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "23.800"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "25.892",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "34.951",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "233"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+0.179",
+            "TimeDifftoPositionAhead": "+0.056"
+          },
+          {
+            "TimeDiffToFastest": "+0.340",
+            "TimeDifftoPositionAhead": "+0.146"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 64,
+        "Stopped": false
+      },
+      "87": {
+        "BestLapTime": {
+          "Lap": 11,
+          "Value": "1:14.570"
+        },
+        "BestLapTimes": [
+          {
+            "Lap": 11,
+            "Value": "1:14.449"
+          },
+          {
+            "Lap": 11,
+            "Value": "1:14.570"
+          },
+          {}
+        ],
+        "Cutoff": false,
+        "InPit": false,
+        "KnockedOut": false,
+        "LastLapTime": {
+          "OverallFastest": false,
+          "PersonalFastest": false,
+          "Status": 0,
+          "Value": "1:34.823"
+        },
+        "Line": 14,
+        "NumberOfLaps": 19,
+        "NumberOfPitStops": 3,
+        "PitOut": false,
+        "Position": "14",
+        "RacingNumber": "87",
+        "Retired": false,
+        "Sectors": [
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "21.130",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": "21.130"
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "26.153",
+            "Segments": [
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2049
+              },
+              {
+                "Status": 2048
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          },
+          {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "PreviousValue": "36.221",
+            "Segments": [
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              },
+              {
+                "Status": 0
+              }
+            ],
+            "Status": 0,
+            "Stopped": false,
+            "Value": ""
+          }
+        ],
+        "ShowPosition": true,
+        "Speeds": {
+          "FL": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "I1": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": "249"
+          },
+          "I2": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          },
+          "ST": {
+            "OverallFastest": false,
+            "PersonalFastest": false,
+            "Status": 0,
+            "Value": ""
+          }
+        },
+        "Stats": [
+          {
+            "TimeDiffToFastest": "+1.069",
+            "TimeDifftoPositionAhead": "+0.103"
+          },
+          {
+            "TimeDiffToFastest": "+1.494",
+            "TimeDifftoPositionAhead": "+0.144"
+          },
+          {
+            "TimeDiffToFastest": "",
+            "TimeDifftoPositionAhead": ""
+          }
+        ],
+        "Status": 64,
+        "Stopped": false
+      }
+    },
+    "NoEntries": [
+      22,
+      16,
+      10
+    ],
+    "SessionPart": 2,
+    "Withheld": false,
+    "_kf": true
+  },
+  "WeatherData": {
+    "AirTemp": "21.3",
+    "Humidity": "23.9",
+    "Pressure": "1028.6",
+    "Rainfall": "0",
+    "TrackTemp": "30.6",
+    "WindDirection": "193",
+    "WindSpeed": "1.1",
+    "_kf": true
+  }
+}
